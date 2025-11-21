@@ -2,7 +2,6 @@
 
 # Scalar
 
-Values of scalar type
 
 ## Properties
 

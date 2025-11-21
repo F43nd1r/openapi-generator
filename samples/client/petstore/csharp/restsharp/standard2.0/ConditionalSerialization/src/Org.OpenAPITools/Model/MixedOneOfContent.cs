@@ -28,7 +28,7 @@ using System.Reflection;
 namespace Org.OpenAPITools.Model
 {
     /// <summary>
-    /// Mixed oneOf types for testing
+    /// MixedOneOfContent
     /// </summary>
     [JsonConverter(typeof(MixedOneOfContentJsonConverter))]
     [DataContract(Name = "MixedOneOf_content")]

@@ -25,7 +25,7 @@ using Org.OpenAPITools.Client;
 namespace Org.OpenAPITools.Model
 {
     /// <summary>
-    /// Mixed anyOf types for testing
+    /// MixedAnyOfContent
     /// </summary>
     public partial class MixedAnyOfContent : IValidatableObject
     {

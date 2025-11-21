@@ -1,6 +1,5 @@
 # Dog
 
-Dog information
 
 ## Properties
 

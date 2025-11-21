@@ -1103,7 +1103,6 @@ impl AnyOfGet202Response {
     }
 }
 
-/// Test a model containing an anyOf of a hash map
 #[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
 #[cfg_attr(feature = "conversion", derive(frunk::LabelledGeneric))]
 pub struct AnyOfHashMapObject(swagger::AnyOf2<String,std::collections::HashMap<String, String>>);
@@ -1241,7 +1240,7 @@ impl AnyOfHashMapObject {
     }
 }
 
-/// Test a model containing an anyOf
+/// Alternate option
 #[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
 #[cfg_attr(feature = "conversion", derive(frunk::LabelledGeneric))]
 pub struct AnyOfObject(swagger::AnyOf2<models::AnyOfObjectAnyOf,String>);
@@ -2370,7 +2369,7 @@ impl FormTestRequestEnumField {
     }
 }
 
-/// Test a model containing an anyOf that starts with a number
+/// Alternate option
 #[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
 #[cfg_attr(feature = "conversion", derive(frunk::LabelledGeneric))]
 pub struct Model12345AnyOfObject(swagger::AnyOf2<models::Model12345AnyOfObjectAnyOf,String>);

@@ -36,7 +36,7 @@ import org.openapitools.client.JSON;
 
 
 /**
- * A schema that does not have any special character.
+ * ChildSchema
  */
 @JsonPropertyOrder({
   ChildSchema.JSON_PROPERTY_PROP1

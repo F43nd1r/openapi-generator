@@ -15,6 +15,9 @@ import { Dog } from '../models/Dog';
 import { HttpFile } from '../http/http';
 
 /**
+* Any kind of pet
+*/
+/**
  * @type PetsPatchRequest
  * Type
  * @export
@@ -23,6 +26,7 @@ export type PetsPatchRequest = Cat | Dog | any;
 
 /**
 * @type PetsPatchRequestClass
+    * Any kind of pet
 * @export
 */
 export class PetsPatchRequestClass {

@@ -21,7 +21,6 @@ import ApiClient from '../ApiClient';
 class StringOrBoolean {
     /**
      * Constructs a new <code>StringOrBoolean</code>.
-     * String or boolean
      * @alias module:model/StringOrBoolean
      * @param {(module:model/Boolean|module:model/String)} instance The actual instance to initialize StringOrBoolean.
      */

@@ -2,7 +2,6 @@
 
 # ScalarAnyOf
 
-Values of scalar type using anyOf
 
 ## Properties
 

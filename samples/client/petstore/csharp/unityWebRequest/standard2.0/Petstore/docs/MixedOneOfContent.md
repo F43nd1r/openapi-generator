@@ -1,5 +1,4 @@
 # Org.OpenAPITools.Model.MixedOneOfContent
-Mixed oneOf types for testing
 
 ## Properties
 

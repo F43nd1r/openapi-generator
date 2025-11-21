@@ -2,7 +2,6 @@
 
 # StringOrInt
 
-string or int
 
 ## Properties
 

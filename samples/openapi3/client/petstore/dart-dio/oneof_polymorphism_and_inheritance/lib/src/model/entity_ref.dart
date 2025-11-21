@@ -12,7 +12,7 @@ import 'package:built_value/serializer.dart';
 
 part 'entity_ref.g.dart';
 
-/// EntityRef
+/// Entity reference schema to be use for all entityRef class.
 ///
 /// Properties:
 /// * [href] - Hyperlink reference

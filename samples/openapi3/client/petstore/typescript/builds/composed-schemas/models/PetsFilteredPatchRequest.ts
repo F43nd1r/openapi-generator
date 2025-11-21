@@ -14,6 +14,9 @@ import { PetByAge } from '../models/PetByAge';
 import { PetByType } from '../models/PetByType';
 import { HttpFile } from '../http/http';
 
+/**
+* Any kind of filter
+*/
 export class PetsFilteredPatchRequest {
     'age': number;
     'nickname'?: string;

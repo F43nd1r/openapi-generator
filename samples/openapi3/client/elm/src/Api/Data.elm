@@ -98,8 +98,6 @@ type alias Array =
     }
 
 
-{-| Composed model
--}
 type alias Composed =
     { base : Float
     , value : Maybe String

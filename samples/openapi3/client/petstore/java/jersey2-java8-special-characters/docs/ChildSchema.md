@@ -2,7 +2,6 @@
 
 # ChildSchema
 
-A schema that does not have any special character.
 
 ## Properties
 

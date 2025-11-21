@@ -26,7 +26,7 @@ using System.Reflection;
 namespace Org.OpenAPITools.Model
 {
     /// <summary>
-    /// Mixed anyOf types for testing
+    /// MixedAnyOfContent
     /// </summary>
     [JsonConverter(typeof(MixedAnyOfContentJsonConverter))]
     [DataContract(Name = "MixedAnyOf_content")]

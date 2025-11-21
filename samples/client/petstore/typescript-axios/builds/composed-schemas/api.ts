@@ -27,9 +27,6 @@ export interface Cat {
     'hunts'?: boolean;
     'age'?: number;
 }
-/**
- * Dog information
- */
 export interface Dog {
     'bark'?: boolean;
     'breed'?: DogBreedEnum;
@@ -63,6 +60,9 @@ export const PetByTypePetTypeEnum = {
 
 export type PetByTypePetTypeEnum = typeof PetByTypePetTypeEnum[keyof typeof PetByTypePetTypeEnum];
 
+/**
+ * Any kind of filter
+ */
 export interface PetsFilteredPatchRequest {
     'age': number;
     'nickname'?: string;
@@ -79,6 +79,7 @@ export type PetsFilteredPatchRequestPetTypeEnum = typeof PetsFilteredPatchReques
 
 /**
  * @type PetsPatchRequest
+ * Any kind of pet
  */
 export type PetsPatchRequest = Cat | Dog | any;
 

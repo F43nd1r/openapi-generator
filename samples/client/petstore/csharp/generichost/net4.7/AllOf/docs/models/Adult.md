@@ -1,5 +1,4 @@
 # Org.OpenAPITools.Model.Adult
-A representation of an adult
 
 ## Properties
 

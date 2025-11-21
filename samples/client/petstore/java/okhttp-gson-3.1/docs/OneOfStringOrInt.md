@@ -2,7 +2,6 @@
 
 # OneOfStringOrInt
 
-string or int (onefOf)
 
 ## Properties
 

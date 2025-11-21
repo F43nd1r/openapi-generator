@@ -28,7 +28,7 @@ import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 
 /**
- * EntityRef
+ * Entity reference schema to be use for all entityRef class.
  */
 @JsonPropertyOrder({
   EntityRef.JSON_PROPERTY_HREF,

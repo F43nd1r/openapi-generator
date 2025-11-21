@@ -2,6 +2,7 @@
 
 # EntityRef
 
+Entity reference schema to be use for all entityRef class.
 
 ## Properties
 

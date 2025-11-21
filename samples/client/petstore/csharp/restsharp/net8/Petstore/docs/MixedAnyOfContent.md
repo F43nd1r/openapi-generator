@@ -1,5 +1,4 @@
 # Org.OpenAPITools.Model.MixedAnyOfContent
-Mixed anyOf types for testing
 
 ## Properties
 

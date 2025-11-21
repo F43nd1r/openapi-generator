@@ -1,5 +1,6 @@
 # PetsPatchRequest
 
+Any kind of pet
 
 ## Properties
 

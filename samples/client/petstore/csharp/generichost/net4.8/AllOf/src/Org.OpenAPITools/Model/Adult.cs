@@ -25,7 +25,7 @@ using Org.OpenAPITools.Client;
 namespace Org.OpenAPITools.Model
 {
     /// <summary>
-    /// A representation of an adult
+    /// Adult
     /// </summary>
     public partial class Adult : Person, IValidatableObject
     {

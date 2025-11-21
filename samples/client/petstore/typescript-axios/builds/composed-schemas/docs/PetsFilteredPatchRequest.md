@@ -1,5 +1,6 @@
 # PetsFilteredPatchRequest
 
+Any kind of filter
 
 ## Properties
 

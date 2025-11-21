@@ -27,7 +27,7 @@ using Org.OpenAPITools.Client;
 namespace Org.OpenAPITools.Model
 {
     /// <summary>
-    /// Child
+    /// A representation of a child
     /// </summary>
     public partial class Child : Person, IValidatableObject
     {

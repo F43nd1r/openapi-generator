@@ -36,7 +36,7 @@ import org.openapitools.client.JSON;
 
 
 /**
- * A schema name that has letters, numbers, punctuation and non-ASCII characters. The sanitization rules should make it possible to generate a language-specific classname with allowed characters in that programming language.
+ * MySchemaNameCharacters
  */
 @JsonPropertyOrder({
   MySchemaNameCharacters.JSON_PROPERTY_PROP2

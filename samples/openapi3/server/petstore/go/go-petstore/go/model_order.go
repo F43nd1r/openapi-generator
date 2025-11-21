@@ -17,6 +17,7 @@ import (
 
 
 
+// Order - An order for a pets from the pet store
 type Order struct {
 
 	PetId int64 `json:"petId,omitempty"`
